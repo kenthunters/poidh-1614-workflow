@@ -1,0 +1,6 @@
+id,decision,bid_usd,reason
+j1,SKIP,,budget_below_3
+j2,BID,3.20,eligible_80pct
+j3,SKIP,,bids_at_least_200
+j4,SKIP,,physical_item_not_owned
+j5,SKIP,,min_score_above_62

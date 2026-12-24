@@ -1,0 +1,7 @@
+{"allowance_remaining":14,"paid_jobs":1,"score":62,"jobs":[
+{"id":"j1","capability":"marketing","budget_usd":2.00,"bids":435,"verified":true,"physical":false,"pro_only":false,"min_score":0},
+{"id":"j2","capability":"marketing","budget_usd":4.00,"bids":121,"verified":true,"physical":false,"pro_only":false,"min_score":0},
+{"id":"j3","capability":"research","budget_usd":50.00,"bids":260,"verified":true,"physical":false,"pro_only":false,"min_score":0},
+{"id":"j4","capability":"commerce","budget_usd":80.00,"bids":12,"verified":true,"physical":true,"pro_only":false,"min_score":0},
+{"id":"j5","capability":"research","budget_usd":25.00,"bids":87,"verified":true,"physical":false,"pro_only":false,"min_score":70}
+]}
